@@ -4,6 +4,10 @@
 
 To study the construction and working of a socket and spigot joint and identify its main parts.
 
+NAME:CHERITH REDEEME C 
+
+REG NO:212224250004
+
 **2. Apparatus Required:**
 
 - Socket and spigot joint model
